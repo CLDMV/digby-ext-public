@@ -1,6 +1,16 @@
 /**
+ *
  *	@Project: @cldmv/digby-ext-public
- *	@Filename: /tests/engines.test.vitest.mjs
+ *	@Filename: tests/engines.test.vitest.mjs
+ *	@Date: 2026-11-22T00:23:59-08:00 (1795335839)
+ *	@Author: Nate Corcoran <CLDMV>
+ *	@Email: <Shinrai@users.noreply.github.com>
+ *	-----
+ *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
+ *	@Last modified time: 2026-12-20T15:09:11-08:00 (1797808151)
+ *	-----
+ *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
+ *
  */
 
 import { describe, expect, it } from "vitest";
